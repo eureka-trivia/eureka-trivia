@@ -31,7 +31,7 @@ const EUREKA_TRIVIA_001_FACEBOOK_POST_URL = 'https://www.facebook.com/erwin.tumo
   const fallback=document.getElementById('copy-fallback');
   document.getElementById('fb-copy').addEventListener('click',async()=>{
     if(currentScore===null)return;
-    const message='I scored '+currentScore+'/10 on Eureka! Trivia Challenge #001 — The Amazing Human Body! 💡';
+    const message='I scored '+currentScore+'/10';
     fallback.value=message;
     try {
       if(!navigator.clipboard || !navigator.clipboard.writeText)throw new Error('Clipboard unavailable');
